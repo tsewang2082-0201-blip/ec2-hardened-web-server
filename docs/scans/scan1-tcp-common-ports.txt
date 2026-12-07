@@ -1,0 +1,9 @@
+# Nmap 7.99 scan initiated Mon Dec  7 07:36:25 2026 as: /usr/lib/nmap/nmap -sS -oN /home/kali/scans/scan1-raw.txt x.x.x.x
+Nmap scan report for ec2-x-x-x-x.ap-southeast-2.compute.amazonaws.com (x.x.x.x)
+Host is up (0.020s latency).
+Not shown: 998 filtered tcp ports (no-response)
+PORT   STATE SERVICE
+22/tcp open  ssh
+80/tcp open  http
+
+# Nmap done at Mon Dec  7 07:36:44 2026 -- 1 IP address (1 host up) scanned in 19.38 seconds
