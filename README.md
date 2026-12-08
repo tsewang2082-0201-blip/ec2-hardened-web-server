@@ -17,7 +17,7 @@ Author: Tsewang, first-year BSc Cybersecurity student at IIMS College, Kathmandu
 
 ## 2. Architecture
 
-![Detailed architecture diagram](docs/images/architecture-detailed.png)
+![Detailed architecture diagram](docs/images/architecture.png)
 
 - Layer 1: AWS security group. SSH from my IP only, HTTP open to everyone.
 - Layer 2: UFW firewall on the server. Default deny for incoming traffic.
