@@ -6,7 +6,7 @@ Authorized lab use only. Everything in this repo was done on my own AWS server, 
 
 A small Ubuntu web server on AWS EC2, hardened in layers and then scanned from outside with Nmap to check the result. Every step, finding and limitation is documented, including what is still missing.
 
-Author: Tsewang, first-year BSc Cybersecurity student at IIMS College, Kathmandu. This is Week 2 of an 8-week portfolio to prepare for a first cybersecurity internship.
+Author: Tsewang, Cybersecurity student at IIMS College, Kathmandu. 
 
 ## 1. Overview
 
@@ -23,7 +23,7 @@ Author: Tsewang, first-year BSc Cybersecurity student at IIMS College, Kathmandu
 - Layer 2: UFW firewall on the server. Default deny for incoming traffic.
 - Layer 3: settings of each service (sshd, fail2ban, Nginx).
 - Monitoring: CloudTrail event history and an AWS Budgets cost alert.
-- Editable diagram sources: `docs/architecture.drawio` and `docs/architecture-detailed.drawio`.
+
 
 ## 3. Setup
 
@@ -74,11 +74,11 @@ Nmap scans of my own instance
 - Scan 1: a SYN scan of the 1000 most common ports at default speed.
 - Scan 2: service detection on ports 22, 80 and 443.
 - No scripts and no aggressive options.
-- Commands (replace the placeholder with your own server):
+- Commands:
 
 ```
-sudo nmap -sS -oN scan1-raw.txt <your-server>
-sudo nmap -sS -sV -p 22,80,443 -oN scan2-raw.txt <your-server>
+sudo nmap -sS -oN scan1-raw.txt <my-server>
+sudo nmap -sS -sV -p 22,80,443 -oN scan2-raw.txt <my-server>
 ```
 
 - Only scan servers you own. AWS allows port scanning your own EC2 instance without prior approval, but it forbids anything that performs or simulates a denial-of-service attack. My notes on the policy are in `docs/day3-notes.md`. Read the current policy before you scan.
